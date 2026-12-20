@@ -4,6 +4,11 @@ public class factorial {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the number : ");
         int n = sc.nextInt();
+        int temp =  1 ; 
+        for(int i = 1 ; i <= n ; i++){
+            temp = temp * i;
+        }
+        System.out.println(" Factorial is : " + temp);
         
     }
 }
