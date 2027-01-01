@@ -4,9 +4,10 @@ public class sumofdigits{
         Scanner sc  = new Scanner(System.in);
         System.out.println("enter the number : ");
         int n = sc.nextInt();
-int sum = 0;
-        while(n > 0){
-}
+        int sum = 0;
+        while(n>0){
+
+        }
         
     }
 }
